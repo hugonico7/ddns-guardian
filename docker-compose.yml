@@ -1,0 +1,11 @@
+---
+services:
+  ddns-cloudflare:
+    build: .
+    container_name: ddns-guardian-cloudflare
+    restart: unless-stopped
+    environment:
+      - CLOUDFLARE_API_TOKEN=${CLOUDFLARE_API_TOKEN}
+      - CLOUDFLARE_ZONE_ID=${CLOUDFLARE_ZONE_ID}
+      - FQDN=${FQDN}
+      - CHECK_INTERVAL=${CHECK_INTERVAL}
