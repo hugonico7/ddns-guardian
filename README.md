@@ -12,7 +12,6 @@
 - ✅ Runs as Docker container
 - ✅ Configurable check intervals
 - ✅ Structured logging
-- ✅ Lightweight (~10MB image)
 
 ## 🚀 Quick Start
 
