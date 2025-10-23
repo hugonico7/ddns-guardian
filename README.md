@@ -21,7 +21,7 @@
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/hugonico7/cloudflare-ddns-go.git
+git clone https://github.com/hugonico7/ddns-guardian
 cd ddns-guardian
 ```
 
